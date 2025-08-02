@@ -1,0 +1,29 @@
+.allblogs{
+	width: 100%;
+	height: max-content;
+	margin-top: 32px;
+	padding: 0 70px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	margin-bottom: 70px;
+	gap: 56px;
+	h1{
+		color: #1A1A1A;
+	}
+	.cards{
+		display: grid;
+		grid-template-columns: auto auto auto;
+		gap: 32px;
+	}
+}
+
+@media screen and (max-width:992px){
+	.allblogs{
+		padding: 0 20px;
+		.cards{
+			display: flex;
+			flex-direction: column;
+		}
+	}
+}
